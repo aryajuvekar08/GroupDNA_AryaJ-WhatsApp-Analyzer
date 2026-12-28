@@ -47,3 +47,6 @@ Arya Juvekar
 
 ## Learning Outcomes
 This project demonstrates Python programming fundamentals, file handling, data processing, dictionaries, loops, conditional statements and NumPy arrays.
+## Project Output
+
+![GroupDNA Dashboard](GroupDNA_Output.png)
